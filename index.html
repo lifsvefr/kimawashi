@@ -946,6 +946,15 @@ TYPES.push(Object.assign({}, TYPE.sandals, { id: "twostrap", label: "Two-strap s
 } }));
 TYPE.twostrap = TYPES[TYPES.length - 1];
 
+/* her cream walking sneakers: the app's sneaker shape with a thick cushioned sole that meets the shoe in a soft wave */
+TYPE.chunky.art = () => {
+  const one =
+    P("M12 62 Q12 50 24 50 L36 52 Q46 56 54 61 L76 64 Q88 66 88 71 C52 82 30 66 12 74 Z", F) +
+    P("M12 74 C30 66 52 82 88 71 Q90 79 85 83 Q82 86 76 86 L20 86 Q12 86 12 80 Z", "#F3EAD8") +
+    P("M39 60 L45 57 M43 63 L49 60 M47 66 L53 63");
+  return `<g transform="translate(-4 -12)">${one}</g>${one}`;
+};
+
 /* plain-language descriptions and everyday search words for each type */
 const TYPE_INFO = {
   tee: ["A short-sleeve cotton top. The most basic layer.", "t-shirt tshirt top"],
@@ -2088,7 +2097,7 @@ const REAL = {
   platforms: { w: 38 }, skate: { w: 36 }, tie: { h: 52 }, bow: { w: 20 }, brooch: { w: 14 }, headscarf: { h: 56 },
   beret: { w: 28 }, bucket: { w: 32 }, cap: { w: 30 }, scarf: { h: 70 }, socks: { h: 28 }, tights: { h: 52 }, belt: { w: 52 }, necklace: { h: 26 }, watch: { h: 22 }, glasses: { w: 15 }, umbrella: { h: 62 }, beanie: { w: 24 }, sunhat: { w: 42 }, hairclip: { w: 14 }, gloves: { h: 26 }, earrings: { w: 14 }, sunglasses: { w: 15 }, bandana: { w: 42 }
 };
-Object.assign(BBOX, {"tote":[18,4,64,92],"gathered":[20,18,60,75],"watch":[15,12,69,76],"socks":[14,18,73.6,59.6],"loafers":[7,38,82,48],"teedress":[24.6,4,50.8,94],"canvastote":[22,10,56,82],"twostrap":[5.8,3,88.4,94]});
+Object.assign(BBOX, {"tote":[18,4,64,92],"gathered":[20,18,60,75],"watch":[15,12,69,76],"socks":[14,18,73.6,59.6],"loafers":[7,38,82,48],"teedress":[24.6,4,50.8,94],"canvastote":[22,10,56,82],"twostrap":[5.8,3,88.4,94],"chunky":[8,38,80.6,48]});
 Object.assign(REAL, { watch: { w: 30 }, socks: { w: 30 }, teedress: { h: 112 }, canvastote: { h: 56 }, twostrap: { h: 26 } });
 const PAD = 2;
 function pieceBox(p) {
